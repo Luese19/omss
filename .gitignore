@@ -1,0 +1,304 @@
+# ===========================================
+# OMS PROJECT - COMPREHENSIVE .gitignore
+# ===========================================
+
+# =====================================
+# NODE.JS & NPM
+# =====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =====================================
+# ENVIRONMENT & SECRETS
+# =====================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# Firebase private key files
+*firebase-adminsdk*.json
+serviceAccountKey.json
+firebase-config.js
+
+# API Keys and secrets
+secrets/
+config/secrets/
+*.pem
+*.key
+*.crt
+
+# =====================================
+# BUILD OUTPUT & DISTRIBUTION
+# =====================================
+dist/
+build/
+dist-ssr/
+*.local
+
+# Production builds
+oms/dist/
+oms/build/
+backend/build/
+
+# =====================================
+# FILE UPLOADS & STORAGE
+# =====================================
+backend/uploads/
+uploads/
+temp-uploads/
+*.tmp
+*.temp
+
+# User uploaded documents
+backend/uploads/documents/
+test-uploads/
+uploads-backup/
+
+# =====================================
+# LOGS & DEBUG FILES
+# =====================================
+logs/
+*.log
+crash.log
+error.log
+debug.log
+combined.log
+
+# Runtime logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================================
+# OPERATING SYSTEM FILES
+# =====================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+# =====================================
+# EDITORS & IDEs
+# =====================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# =====================================
+# DEPLOYMENT & DOCKER
+# =====================================
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.prod.yml
+
+# Deployment scripts (keep examples)
+deploy.sh
+production-deploy.sh
+
+# Kubernetes
+k8s-secrets/
+*.secret.yaml
+
+# =====================================
+# TESTING & COVERAGE
+# =====================================
+coverage/
+*.lcov
+.nyc_output
+.coverage
+htmlcov/
+.pytest_cache/
+.jest/
+
+# Test results
+test-results/
+junit.xml
+
+# =====================================
+# BACKUP & TEMPORARY FILES
+# =====================================
+backup/
+backups/
+*.backup
+*.bak
+*.orig
+*.rej
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# =====================================
+# SECURITY & COMPLIANCE
+# =====================================
+# SSL Certificates (production)
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Database dumps
+*.sql
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+
+# =====================================
+# PERFORMANCE & MONITORING
+# =====================================
+# Performance monitoring
+.clinic/
+clinic/
+flamegraph.html
+*.cpuprofile
+*.heapsnapshot
+
+# =====================================
+# PACKAGE MANAGERS & DEPENDENCIES
+# =====================================
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Bower
+bower_components/
+
+# =====================================
+# CACHE DIRECTORIES
+# =====================================
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist/
+
+# ESLint cache
+.eslintcache
+
+# Stylelint cache
+.stylelintcache
+
+# =====================================
+# MOBILE DEVELOPMENT
+# =====================================
+# React Native
+.expo/
+.expo-shared/
+
+# =====================================
+# DOCUMENTATION BUILD
+# =====================================
+docs/build/
+site/
+
+# =====================================
+# LOCAL DEVELOPMENT
+# =====================================
+# Local development files
+local/
+dev/
+development/
+
+# Mock data files
+mock-data/
+fixtures/
+
+# =====================================
+# CUSTOM PROJECT EXCLUSIONS
+# =====================================
+# Temporary test files
+test-*.txt
+temp-*
+debug-*
+
+# Local configuration overrides
+local.config.js
+dev.config.js
+
+# Personal notes and TODO files
+TODO.md
+NOTES.md
+PERSONAL_NOTES.md
+
+# Development scripts
+dev-*.sh
+test-*.sh
+local-*.ps1
+
+# ===========================================
+# KEEP THESE FILES (EXAMPLES & TEMPLATES)
+# ===========================================
+# Keep example files for deployment
+!.env.example
+!docker-compose.example.yml
+!nginx.conf.example
+
+# Keep documentation
+!README.md
+!DOKPLOY_DEPLOYMENT_GUIDE.md
+!QUICK_DEPLOY_CHECKLIST.md
+!*.md
+
+# Keep configuration templates
+!config/*.example.js
+!config/*.template.js
